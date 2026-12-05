@@ -1,0 +1,66 @@
+/* ─────────────────────────────────────────────────────────────
+   AristaTerra design tokens
+   Colours sampled from the Figma template (Hero.png / stats frame)
+   ───────────────────────────────────────────────────────────── */
+:root {
+  /* Ink & paper */
+  --ink: #22282b;            /* headline / nav pill */
+  --ink-soft: #3d4245;       /* body copy */
+  --ink-muted: #6b7074;      /* captions */
+  --ink-faint: rgba(34, 40, 43, 0.16); /* hairlines, dashed guides */
+  --paper: #f1f1f1;          /* hero background */
+  --paper-deep: #e7e7e7;     /* hero vignette / image seam */
+  --surface: #fafafa;        /* stats band */
+  --white: #ffffff;
+
+  /* Accents */
+  --sparkle: #003034;        /* four-point stars */
+  --field: #01761b;          /* eyebrow dot */
+  --field-600: #1f6b34;
+  --field-100: #e3efe3;
+  --sky: #2a6f97;
+  --amber: #b7791f;
+  --alert: #b23a2e;
+
+  /* Type families — Manrope is the template face.
+     Bangla glyphs fall through to Anek Bangla automatically. */
+  --font-sans: 'Manrope Variable', 'Anek Bangla Variable', system-ui, sans-serif;
+  /* Latin stays Manrope inside Bangla text (Manrope has no Bengali glyphs,
+     so Bengali characters fall through to Anek Bangla by unicode-range) */
+  --font-bn: 'Manrope Variable', 'Anek Bangla Variable', system-ui, sans-serif;
+  --font-mono: 'Fragment Mono', ui-monospace, 'Cascadia Mono', monospace;
+
+  /* Type scale — fluid, 360px → 1440px */
+  --fs-display: clamp(3rem, 1.6rem + 6.2vw, 6.75rem);   /* 48 → 108 */
+  --fs-h2: clamp(2.125rem, 1.45rem + 2.9vw, 4rem);      /* 34 → 64  */
+  --fs-h3: clamp(1.3rem, 1.15rem + 0.6vw, 1.625rem);    /* 21 → 26  */
+  --fs-stat: clamp(2.5rem, 1.75rem + 3.1vw, 4.25rem);   /* 40 → 68  */
+  --fs-lead: clamp(1.0625rem, 0.98rem + 0.4vw, 1.3125rem); /* 17 → 21 */
+  --fs-body: 1rem;            /* 16 */
+  --fs-small: 0.9375rem;      /* 15 */
+  --fs-eyebrow: 1rem;         /* 16 — template "● Top Notch…" */
+  --fs-nav: 1.0625rem;        /* 17 */
+  --fs-mono: 0.8125rem;       /* 13 */
+
+  --lh-tight: 1.02;
+  --lh-heading: 1.08;
+  --lh-body: 1.62;
+
+  --tracking-display: -0.045em;
+  --tracking-heading: -0.035em;
+  --tracking-title: -0.02em;
+
+  /* Layout */
+  --container: 1240px;
+  --gutter: clamp(16px, 4vw, 40px);
+  --section-y: clamp(80px, 10vw, 152px);
+  --radius-sm: 12px;
+  --radius: 22px;
+  --radius-lg: 32px;
+  --pill: 999px;
+
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.7) inset, 0 18px 40px -24px rgba(34, 40, 43, 0.28);
+  --shadow-btn: 0 18px 36px -12px rgba(0, 0, 0, 0.45), 0 2px 0 rgba(255, 255, 255, 0.08) inset;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
