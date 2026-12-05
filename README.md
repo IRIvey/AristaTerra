@@ -85,7 +85,32 @@ Fonts are self-hosted through `@fontsource`, so the page works offline at the ve
 
 ## Built with
 
-React 18, Vite 5, Recharts, @fontsource (Manrope, Anek Bangla, Fragment Mono). Field maps are hand-written SVG; charts use Recharts. Some of the code and copy in this repository was written with the help of an AI coding assistant.
+React 18, Vite 5, Recharts, @fontsource (Manrope, Anek Bangla, Fragment Mono). Field maps are hand-written SVG; charts use Recharts.
+
+## AI tools, APIs and libraries (disclosure)
+
+| What | Tool | Used for |
+|---|---|---|
+| Frontend code and copy | Claude (Anthropic), via Claude Code | Helped write the React components, screen copy and demo data in this repository |
+| Pitch video edit | Claude (Anthropic), via Claude Code | Recorded the app demo, built the motion graphics, edited and colour-graded the footage, cleaned and timed the voiceover, mixed the music and wrote the caption file |
+
+No AI-generated images, video or voices appear in the pitch video:
+
+- The app screens are screen recordings of this frontend running locally.
+- The titles, charts and the architecture diagram are HTML/CSS graphics rendered frame by frame from code.
+- The voiceover is a team member's own voice, with noise reduction applied.
+- The team cards were designed by the team.
+
+**Video pipeline libraries:** FFmpeg (encoding, noise reduction, time-stretching with Rubber Band, loudness normalisation), Puppeteer with Google Chrome (screen recording and graphics rendering), Python with NumPy, OpenCV and Pillow (compositing and grading).
+
+**No external APIs are called.** The data sources named in the app (Sentinel-2, GloFAS, ISRIC SoilGrids, FAO-56, BRRI) describe the planned build; the demo runs on precomputed static data.
+
+## Credits
+
+- **UI template:** *Agriculture & Farm Landing*, Figma Community.
+- **Stock footage (free licence, Pexels):** clips 13135278, 13780879, 13779953, 15034933, 11429388 and 1124710.
+- **Music (royalty-free):** *Agriculture Organic Farming Music* by mfcc (Pixabay), plus separate intro and outro tracks.
+- **Fonts:** Manrope, Anek Bangla and Fragment Mono (SIL Open Font License), via @fontsource.
 
 ## License
 
